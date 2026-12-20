@@ -1,0 +1,20 @@
+{
+  "env": {
+    "HYPERFRAMES_SKIP_SKILLS": "1",
+    "HYPERFRAMES_NO_UPDATE_CHECK": "1",
+    "HYPERFRAMES_FFMPEG_PATH": "/home/user/l-u-tr-t-ng/.claude/skills/motion-studio/node_modules/ffmpeg-static/ffmpeg",
+    "HYPERFRAMES_FFPROBE_PATH": "/home/user/l-u-tr-t-ng/.claude/skills/motion-studio/node_modules/@ffprobe-installer/linux-x64/ffprobe"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"/home/user/l-u-tr-t-ng/.claude/skills/motion-studio/scripts/session-env.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

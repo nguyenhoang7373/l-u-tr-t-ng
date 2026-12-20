@@ -1,0 +1,5 @@
+node_modules/
+.tools/
+.hyperframes/
+videos/*/renders/
+videos/*/assets/*.mp4
